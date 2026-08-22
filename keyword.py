@@ -1,5 +1,5 @@
 # python keywords
-# the following words are python keyworkds so it is not allowed to use them as the variable name, function name and class name:
+# the following words are python keywords so it is not allowed to use them as the variable name, function name and class name:
 # True, False, None
 # and, or, not, is, in
 # if, else, elif, for, while, break, continue, pass, try, except, finally, raise, assert
